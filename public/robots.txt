@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /community
+Allow: /jobs
+Allow: /
+Sitemap: https://aibuhuang.com/sitemap.xml
